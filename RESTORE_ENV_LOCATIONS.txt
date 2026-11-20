@@ -1,0 +1,9 @@
+﻿Repository: PortFolio--main
+Source folder: E:\My projects\PortFolio--main
+Date: 2026-11-20 21:43:14
+
+Environment and credential files (restore to this exact repository-relative path):
+
+- PortFolio--main/.env.example
+
+Each path is relative to this repository root.
